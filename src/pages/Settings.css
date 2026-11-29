@@ -1,0 +1,271 @@
+
+.settings-page {
+  width: 100%;
+  color: #542c38;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.settings-eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #929078;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.settings-header h1 {
+  margin: 0;
+  color: #542c38;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.settings-header p {
+  margin: 9px 0 0;
+  color: #898477;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.settings-section {
+  margin-bottom: 23px;
+  padding: 27px;
+  background: #f7f1e5;
+  border: 1px solid rgba(84, 44, 56, 0.1);
+  border-radius: 19px;
+  box-shadow: 0 8px 24px rgba(61, 32, 42, 0.04);
+}
+
+.settings-section-heading {
+  margin-bottom: 24px;
+}
+
+.settings-section-heading h2 {
+  margin: 0;
+  color: #542c38;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.settings-section-heading p {
+  margin: 8px 0 0;
+  color: #898477;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* PROFILE */
+
+.settings-profile {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(84, 44, 56, 0.1);
+}
+
+.settings-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  color: #fff8ed;
+  background: #542c38;
+  border-radius: 19px;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.settings-profile-info h3 {
+  margin: 0;
+  color: #542c38;
+  font-size: 18px;
+}
+
+.settings-profile-info p {
+  margin: 6px 0 9px;
+  color: #898477;
+  font-size: 12px;
+}
+
+.settings-account-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  color: #68714f;
+  background: #e5e6d1;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 750;
+}
+
+/* DETAILS */
+
+.settings-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.settings-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 16px;
+  background: #fbf6ec;
+  border: 1px solid rgba(84, 44, 56, 0.08);
+  border-radius: 12px;
+}
+
+.settings-detail span {
+  color: #929078;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.settings-detail strong {
+  overflow-wrap: anywhere;
+  color: #542c38;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* SECURITY OPTIONS */
+
+.settings-option-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 3px;
+  border-top: 1px solid rgba(84, 44, 56, 0.1);
+}
+
+.settings-option-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  color: #542c38;
+  background: #eee5d5;
+  border-radius: 12px;
+  font-size: 19px;
+}
+
+.settings-option-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 6px;
+}
+
+.settings-option-content strong {
+  color: #542c38;
+  font-size: 13px;
+}
+
+.settings-option-content span {
+  color: #898477;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.settings-status,
+.settings-pending {
+  flex-shrink: 0;
+  padding: 8px 11px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.settings-status {
+  color: #68714f;
+  background: #e5e6d1;
+}
+
+.settings-pending {
+  color: #80633d;
+  background: #f1e3c8;
+}
+
+/* FOOTER CARD */
+
+.settings-footer-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 15px;
+  padding: 23px;
+  background: #542c38;
+  border-radius: 18px;
+}
+
+.settings-footer-symbol {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  color: #542c38;
+  background: #f1e3a6;
+  border-radius: 14px;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.settings-footer-card h3 {
+  margin: 0;
+  color: #fff8ed;
+  font-size: 16px;
+}
+
+.settings-footer-card p {
+  margin: 6px 0;
+  color: rgba(255, 248, 237, 0.75);
+  font-size: 11px;
+}
+
+.settings-footer-card span {
+  color: #d6c58e;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+  .settings-section {
+    padding: 21px 16px;
+  }
+
+  .settings-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-option {
+    flex-wrap: wrap;
+  }
+
+  .settings-option-content {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .settings-status,
+  .settings-pending {
+    margin-left: 58px;
+  }
+}
