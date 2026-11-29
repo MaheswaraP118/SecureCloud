@@ -1,7 +1,11 @@
-
 import { useRef, useState } from 'react';
 import { supabase } from '../lib/supabase';
 import './UploadTest.css';
+
+// Uses the deployed backend URL in production and localhost during local development.
+const API_URL = (
+  import.meta.env.VITE_API_URL || 'http://localhost:5000'
+).replace(/\/$/, '');
 
 interface UploadTestProps {
   onUploadComplete?: () => void;
@@ -91,7 +95,7 @@ export default function UploadTest({
         (resolve, reject) => {
           const xhr = new XMLHttpRequest();
 
-          xhr.open('POST', 'http://localhost:5000/api/files/upload');
+          xhr.open('POST', `${API_URL}/api/files/upload`);
 
           xhr.setRequestHeader(
             'Authorization',
